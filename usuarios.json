@@ -1,0 +1,49 @@
+[
+  {
+    "id": 1,
+    "nombre": "admin",
+    "correo": "richarbarrales2@gmail.com",
+    "salt": "fbe7ae09da1663040841ae9636ea48c9",
+    "hash": "21236f84b98204437416ed45e856887f9931eb6fda7c78bd6b3b7dd781789e61"
+  },
+  {
+    "id": 2,
+    "nombre": "Alexis Contreras",
+    "correo": "acontreras43397@gmail.com",
+    "rol": "alumno",
+    "salt": "dbef2fe95960c440de2c61e86406ac64",
+    "hash": "a8b504544f48a6ea6fcc1fe9749671963e9b6bfc6e127672c2953f799ebafb0c"
+  },
+  {
+    "id": 3,
+    "nombre": "Alexa",
+    "correo": "chanya020810@gmail.com",
+    "rol": "alumno",
+    "salt": "d4aa55cba513783fc5c66315bb37d819",
+    "hash": "7f00fd0dd82a7a14209acd85906ca200cce31064ed85029674a0bd5a751da118"
+  },
+  {
+    "id": 4,
+    "nombre": "Eduardo",
+    "correo": "edgarflores890.com@gmail.com",
+    "rol": "alumno",
+    "salt": "c5d425c3c8e44e0511fbf576fa520874",
+    "hash": "851ee21c229c39bcf98e46737254ff687604ffe837679219060d7040ea5fea78"
+  },
+  {
+    "id": 5,
+    "nombre": "alhi",
+    "correo": "alhidorantes86@gmail.com",
+    "rol": "alumno",
+    "salt": "e9e1e29d31ccab17219a4ece920bf331",
+    "hash": "a6c6281953966f18d28a04de47a13ca7ba22ac0b2fd63e32156fc6e79c35c214"
+  },
+  {
+    "id": 6,
+    "nombre": "maestro",
+    "correo": "prueba2@gmail.com",
+    "rol": "maestro",
+    "salt": "79b8fd057e062b8e8c9965e52c884deb",
+    "hash": "ab95fd926c9b9093719cec9a679bf8c69d305d7456e6fc7865c0831ae42d4c20"
+  }
+]

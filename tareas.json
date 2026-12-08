@@ -1,0 +1,47 @@
+[
+  {
+    "titulo": "Maqueta",
+    "materia": "Biología",
+    "fecha_entrega": "2026-12-10",
+    "descripcion": "Armas una maqueta de una célula, hacer un experimento y un reporte",
+    "id": 2,
+    "usuario_id": 2,
+    "estado": "pendiente"
+  },
+  {
+    "titulo": "Pepito",
+    "materia": "Programa",
+    "fecha_entrega": "2026-12-09",
+    "descripcion": "No se",
+    "id": 3,
+    "usuario_id": 4,
+    "estado": "pendiente"
+  },
+  {
+    "titulo": "Pepito",
+    "materia": "Ciencias naturales",
+    "fecha_entrega": "2026-12-04",
+    "descripcion": "No se",
+    "id": 4,
+    "usuario_id": 3,
+    "estado": "pendiente"
+  },
+  {
+    "titulo": "ejemplo",
+    "materia": "matematicas",
+    "fecha_entrega": "2026-12-12",
+    "descripcion": "ejemplo",
+    "id": 5,
+    "usuario_id": 1,
+    "estado": "pendiente"
+  },
+  {
+    "titulo": "resumen del capitulo 3",
+    "materia": "Español",
+    "fecha_entrega": "2026-12-12",
+    "descripcion": "ejemplo2",
+    "id": 6,
+    "usuario_id": 1,
+    "estado": "pendiente"
+  }
+]
